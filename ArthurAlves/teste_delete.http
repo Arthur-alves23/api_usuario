@@ -1,0 +1,3 @@
+### Excluir cliente metodo DELETE
+DELETE http://localhost/ArthurAlves/excluir_usuario.php?id=1
+

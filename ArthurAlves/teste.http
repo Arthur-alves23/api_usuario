@@ -1,0 +1,14 @@
+### Criar cliente metodo POST
+POST http://localhost/ArthurAlves/api_noite.php
+Content-Type: application/json
+
+{
+    "id": "21",
+    "nome": "arthdausdsr",
+    "email": "artsdsdhsusdr.bfd@example.com",
+    "senha": "123378Aa@",
+    "telefone": "123456-78955",
+    "endereco": "Rua A, 123",
+    "estado": "MG",
+    "data_nascimento": "1990-02-11"
+}

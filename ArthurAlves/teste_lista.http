@@ -1,0 +1,3 @@
+### lista de Clientes cadastrados metodo GET
+
+GET http://localhost/ArthurAlves/listar_usuarios.php
